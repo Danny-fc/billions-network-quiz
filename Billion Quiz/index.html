@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billions Network Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="web icon" href="download.png" type="png">
+</head>
+<body>
+    <div class="container">
+        <header class="quiz-header">
+            <div class="logo-container">
+                <img src="https://cdn.prod.website-files.com/682b2da9ef522c285ba6550a/68862854f74b7090594f88ad_45fe333406b1b154ec4ad5fe99f902b2_logo-p-500.png" alt="Billions Network Logo" class="main-logo">
+            </div>
+            <h1>Billions Network Quiz</h1>
+            <p class="subtitle">Test your knowledge about the Human & AI Network</p>
+        </header>
+
+        <main class="quiz-container">
+            <div class="quiz-card">
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="progress-text" id="progressText">Question 1 of 20</span>
+                </div>
+
+                <div class="question-section" id="questionSection">
+                    <h2 class="question-text" id="questionText">Loading...</h2>
+                    <div class="options-container" id="optionsContainer">
+                        <!-- Options will be populated here -->
+                    </div>
+                </div>
+
+                <div class="feedback-section" id="feedbackSection" style="display: none;">
+                    <div class="feedback-content">
+                        <div class="feedback-icon" id="feedbackIcon"></div>
+                        <h3 class="feedback-text" id="feedbackText"></h3>
+                        <p class="feedback-explanation" id="feedbackExplanation"></p>
+                    </div>
+                    <button class="next-btn" id="nextBtn">Next Question</button>
+                </div>
+
+                <div class="results-section" id="resultsSection" style="display: none;">
+                    <div class="results-content">
+                        <div class="results-icon">🎉</div>
+                        <h2 class="results-title">Quiz Complete!</h2>
+                        <div class="score-display">
+                            <span class="score-number" id="scoreNumber">0</span>
+                            <span class="score-text">out of 20</span>
+                        </div>
+                        <p class="results-message" id="resultsMessage"></p>
+                        <button class="restart-btn" id="restartBtn">Take Quiz Again</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="quiz-footer">
+            <div class="social-links">
+                <a href="https://x.com/timiverse?s=21" target="_blank" rel="noopener noreferrer" class="x-link">
+                    <svg class="x-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                    Follow us on X
+                </a>
+            </div>
+            <p>&copy; 2025 Billions Network Quiz</p>
+            <p class="built-by">Built by <a href="https://x.com/timiverse?s=21" target="_blank" rel="noopener noreferrer" class="timiverse-link">TimiVerse</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
